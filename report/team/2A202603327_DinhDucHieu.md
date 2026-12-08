@@ -22,7 +22,7 @@
 - Ghi nhận pose S3 ở d22_wb01.jpg sát ngưỡng scope: đúng 6/17 điểm visible, 5 mốc đầu đều occluded. Đã chuyển cho reviewer quyết định (status `open`).
 - Bản after: 8 bounding box, 4 skeleton, 0 ERROR, 2 REVIEW (chỉ còn cờ `can_review` của trẻ ở wb04, wb05).
 
-Phần kiểm chéo với thành viên khác sẽ được cập nhật sau khi Lead đối chiếu và chốt bản cuối.
+- **Kết quả kiểm chéo và chốt bản cuối với Lead (Ngô Xuân Tùng):** Bản `after` của TV1 đã được đối chiếu và gộp vào `exports/after/{oms,pose}.xml`. Các mục `d22_wb02.jpg` (`fixed`), `d22_wb03.jpg` (`fixed`, tắt `can_review` trên `adult`), `d22_wb04.jpg`/`d22_wb05.jpg` (`confirmed`) và pose sát ngưỡng scope trên `d22_wb01.jpg` (`confirmed`, đủ ≥6/17 `visible` và có mốc đầu `occluded`) đã được ghi nhận trong `qc/review_log.csv`; bản gộp cuối toàn nhóm đạt `0 ERROR`, `8 REVIEW` (`R_PENDING`).
 
 ## Bằng chứng
 

@@ -21,19 +21,23 @@
 - Kết quả checker sau khi xử lý: 0 ERROR, 1 REVIEW.
 - Ghi nhận cảnh báo R_PENDING tại ảnh d22_wb08.jpg liên quan đến thuộc tính can_review.
 
-Phần kiểm chéo với thành viên khác và kết quả sửa nhãn sau review sẽ được cập nhật sau khi nhóm hoàn thành đối chiếu độc lập.
+- **Kết quả kiểm chéo với bản độc lập của Lead (Ngô Xuân Tùng) và sửa sau review (`AFTER`):**
+  - `d22_wb06.jpg`: Chỉnh mở rộng box `child_seat@S3` (`4764e3b7dcf40ef0-b1`) xuống đáy khung hình (`ybr: 608 → 640`) để ôm trọn phần ghế nhìn thấy (`fixed`).
+  - `d22_wb08.jpg`: Đối chiếu bản độc lập của Lead, thống nhất giữ cờ `occluded=true` cho `child_seat@S3` (`845c2db7baf30990-b3`), giữ `can_review=true` và chốt `belt=not_fastened` cho `person@S3` (`845c2db7baf30990-b2`) trong bản gộp cuối `exports/after/oms.xml`.
+  - Phần Pose (`wb05`, `wb08`, `wb09`) khớp sát với bản độc lập của Lead (0 điểm lệch > 20 px trên `d22_wb08.jpg`), giữ nguyên trong `exports/after/pose.xml`.
+  - Kết quả bản gộp cuối toàn nhóm đạt `0 ERROR`, `8 REVIEW` (`R_PENDING`), đã ghi nhận đầy đủ trong `qc/review_log.csv` và `qc/qc_form.csv`.
 
 ## Bằng chứng
 
-| Chỉ số | Kết quả BEFORE |
-|---|---:|
-| Số ảnh OMS | 5 |
-| Số ảnh Pose | 3 |
-| Số ảnh duy nhất | 6 |
-| Bounding box | 8 |
-| Skeleton | 4 |
-| ERROR | 0 |
-| REVIEW | 1 |
+| Chỉ số | Kết quả BEFORE | Kết quả AFTER |
+|---|---:|---:|
+| Số ảnh OMS | 5 | 5 |
+| Số ảnh Pose | 3 | 3 |
+| Số ảnh duy nhất | 6 | 6 |
+| Bounding box | 8 | 8 |
+| Skeleton | 4 | 4 |
+| ERROR | 0 | 0 |
+| REVIEW | 1 | 1 |
 
 Cảnh báo cần review:
 
@@ -48,3 +52,7 @@ Tệp bằng chứng:
 - handover/member2/before/pose.xml
 - handover/member2/before/summary.json
 - handover/member2/before/issues.csv
+- handover/member2/after/oms.xml
+- handover/member2/after/pose.xml
+- handover/member2/after/summary.json
+- handover/member2/after/issues.csv
