@@ -1,0 +1,158 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<annotations>
+  <version>1.1</version>
+  <image id="0" name="d22_wb05.jpg" width="960" height="640">
+    <skeleton label="person" source="file" z_order="0">
+      <points label="1" source="file" outside="1" occluded="0" points="0.00,0.00">
+      </points>
+      <points label="2" source="file" outside="1" occluded="0" points="0.00,0.00">
+      </points>
+      <points label="3" source="file" outside="1" occluded="0" points="0.00,0.00">
+      </points>
+      <points label="4" source="file" outside="1" occluded="0" points="0.00,0.00">
+      </points>
+      <points label="5" source="file" outside="1" occluded="0" points="0.00,0.00">
+      </points>
+      <points label="6" source="file" outside="0" occluded="0" points="303.99,450.01">
+      </points>
+      <points label="7" source="file" outside="0" occluded="0" points="256.79,454.01">
+      </points>
+      <points label="8" source="file" outside="0" occluded="0" points="314.55,490.01">
+      </points>
+      <points label="9" source="file" outside="0" occluded="0" points="225.11,485.43">
+      </points>
+      <points label="10" source="file" outside="0" occluded="0" points="282.00,492.00">
+      </points>
+      <points label="11" source="file" outside="0" occluded="0" points="214.88,453.16">
+      </points>
+      <points label="12" source="file" outside="0" occluded="1" points="280.83,528.59">
+      </points>
+      <points label="13" source="file" outside="0" occluded="1" points="230.40,529.83">
+      </points>
+      <points label="14" source="file" outside="0" occluded="0" points="240.00,574.00">
+      </points>
+      <points label="15" source="file" outside="0" occluded="0" points="199.77,564.28">
+      </points>
+      <points label="16" source="file" outside="0" occluded="1" points="240.00,620.00">
+      </points>
+      <points label="17" source="file" outside="0" occluded="1" points="159.01,624.60">
+      </points>
+      <attribute name="seat">S3</attribute>
+    </skeleton>
+  </image>
+  <image id="1" name="d22_wb08.jpg" width="960" height="640">
+    <skeleton label="person" source="file" z_order="0">
+      <points label="1" source="file" outside="0" occluded="0" points="233.42,279.47">
+      </points>
+      <points label="2" source="file" outside="0" occluded="0" points="250.07,271.54">
+      </points>
+      <points label="3" source="file" outside="0" occluded="0" points="236.55,269.43">
+      </points>
+      <points label="4" source="file" outside="0" occluded="0" points="296.49,280.13">
+      </points>
+      <points label="5" source="file" outside="1" occluded="0" points="232.03,267.25">
+      </points>
+      <points label="6" source="file" outside="0" occluded="0" points="307.48,321.35">
+      </points>
+      <points label="7" source="file" outside="0" occluded="0" points="257.86,311.81">
+      </points>
+      <points label="8" source="file" outside="0" occluded="0" points="322.49,377.55">
+      </points>
+      <points label="9" source="file" outside="0" occluded="0" points="247.37,368.13">
+      </points>
+      <points label="10" source="file" outside="0" occluded="0" points="271.64,357.71">
+      </points>
+      <points label="11" source="file" outside="0" occluded="0" points="232.35,412.27">
+      </points>
+      <points label="12" source="file" outside="0" occluded="0" points="335.58,409.06">
+      </points>
+      <points label="13" source="file" outside="0" occluded="0" points="266.38,406.54">
+      </points>
+      <points label="14" source="file" outside="0" occluded="0" points="299.76,470.33">
+      </points>
+      <points label="15" source="file" outside="0" occluded="0" points="227.36,457.59">
+      </points>
+      <points label="16" source="file" outside="0" occluded="0" points="279.02,546.78">
+      </points>
+      <points label="17" source="file" outside="0" occluded="0" points="170.42,536.28">
+      </points>
+      <attribute name="seat">S3</attribute>
+    </skeleton>
+    <skeleton label="person" source="file" z_order="0">
+      <points label="1" source="file" outside="0" occluded="0" points="634.90,285.60">
+      </points>
+      <points label="2" source="file" outside="0" occluded="1" points="648.80,266.65">
+      </points>
+      <points label="3" source="file" outside="0" occluded="1" points="617.26,268.77">
+      </points>
+      <points label="4" source="file" outside="0" occluded="1" points="681.66,235.45">
+      </points>
+      <points label="5" source="file" outside="1" occluded="1" points="598.00,238.00">
+      </points>
+      <points label="6" source="file" outside="0" occluded="0" points="719.89,286.76">
+      </points>
+      <points label="7" source="file" outside="0" occluded="0" points="578.83,286.28">
+      </points>
+      <points label="8" source="file" outside="0" occluded="0" points="756.72,384.90">
+      </points>
+      <points label="9" source="file" outside="0" occluded="0" points="554.55,356.34">
+      </points>
+      <points label="10" source="file" outside="0" occluded="0" points="779.26,486.25">
+      </points>
+      <points label="11" source="file" outside="0" occluded="0" points="549.08,405.16">
+      </points>
+      <points label="12" source="file" outside="0" occluded="0" points="700.15,443.34">
+      </points>
+      <points label="13" source="file" outside="0" occluded="0" points="596.19,438.16">
+      </points>
+      <points label="14" source="file" outside="0" occluded="0" points="742.53,572.89">
+      </points>
+      <points label="15" source="file" outside="0" occluded="0" points="685.60,575.35">
+      </points>
+      <points label="16" source="file" outside="1" occluded="0" points="0.00,0.00">
+      </points>
+      <points label="17" source="file" outside="1" occluded="0" points="0.00,0.00">
+      </points>
+      <attribute name="seat">S5</attribute>
+    </skeleton>
+  </image>
+  <image id="2" name="d22_wb09.jpg" width="960" height="640">
+    <skeleton label="person" source="file" z_order="0">
+      <points label="1" source="file" outside="0" occluded="0" points="868.76,362.89">
+      </points>
+      <points label="2" source="file" outside="1" occluded="1" points="892.81,343.50">
+      </points>
+      <points label="3" source="file" outside="0" occluded="0" points="858.86,342.50">
+      </points>
+      <points label="4" source="file" outside="1" occluded="0" points="0.00,0.00">
+      </points>
+      <points label="5" source="file" outside="0" occluded="0" points="776.00,290.00">
+      </points>
+      <points label="6" source="file" outside="0" occluded="1" points="822.95,343.86">
+      </points>
+      <points label="7" source="file" outside="0" occluded="0" points="642.66,302.01">
+      </points>
+      <points label="8" source="file" outside="0" occluded="1" points="780.74,436.75">
+      </points>
+      <points label="9" source="file" outside="0" occluded="0" points="574.03,442.07">
+      </points>
+      <points label="10" source="file" outside="0" occluded="0" points="866.04,578.23">
+      </points>
+      <points label="11" source="file" outside="0" occluded="0" points="621.79,584.89">
+      </points>
+      <points label="12" source="file" outside="0" occluded="0" points="707.19,466.87">
+      </points>
+      <points label="13" source="file" outside="0" occluded="0" points="609.39,462.68">
+      </points>
+      <points label="14" source="file" outside="1" occluded="0" points="0.00,0.00">
+      </points>
+      <points label="15" source="file" outside="1" occluded="0" points="0.00,0.00">
+      </points>
+      <points label="16" source="file" outside="1" occluded="0" points="0.00,0.00">
+      </points>
+      <points label="17" source="file" outside="1" occluded="0" points="0.00,0.00">
+      </points>
+      <attribute name="seat">S5</attribute>
+    </skeleton>
+  </image>
+</annotations>
